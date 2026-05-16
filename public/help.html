@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+  <title>Help Center — XamSwap</title>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml"/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet"/>
+  <style>
+    :root { --bg:#0a0b0f; --card:#151820; --border:rgba(255,255,255,0.06); --text:#f0f2f8; --text2:#8a92a6; --text3:#565e72; --accent:#6366f1; --accent2:#818cf8; }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    body { background:var(--bg); color:var(--text); font-family:'Inter',system-ui,sans-serif; font-size:14px; line-height:1.6; }
+    .container { max-width:720px; margin:0 auto; padding:60px 24px 80px; }
+    .back { display:inline-block; margin-bottom:24px; color:var(--accent); font-size:13px; font-weight:500; text-decoration:none; }
+    h1 { font-size:28px; font-weight:800; margin-bottom:8px; }
+    .sub { color:var(--text2); margin-bottom:40px; }
+    .chat-card { background:var(--card); border:1px solid var(--border); border-radius:16px; padding:32px; text-align:center; margin-bottom:32px; }
+    .chat-card h2 { font-size:18px; font-weight:700; margin-bottom:8px; }
+    .chat-card p { color:var(--text2); font-size:13px; margin-bottom:20px; }
+    .chat-btn { display:inline-flex; align-items:center; gap:8px; padding:12px 24px; background:var(--accent); color:#fff; border:none; border-radius:12px; font-size:14px; font-weight:600; cursor:pointer; transition:background 0.15s; }
+    .chat-btn:hover { background:var(--accent2); }
+    .chat-status { display:flex; align-items:center; gap:6px; justify-content:center; margin-top:12px; font-size:12px; color:var(--text3); }
+    .chat-status .dot { width:8px; height:8px; border-radius:50%; background:#22c55e; }
+    .faq-item { border-bottom:1px solid var(--border); padding:16px 0; }
+    .faq-q { font-weight:600; font-size:14px; cursor:pointer; display:flex; justify-content:space-between; align-items:center; }
+    .faq-q:hover { color:var(--accent2); }
+    .faq-a { color:var(--text2); font-size:13px; padding-top:10px; display:none; }
+    .faq-item.open .faq-a { display:block; }
+    .faq-item.open .faq-arrow { transform:rotate(180deg); }
+    .faq-arrow { transition:transform 0.2s; color:var(--text3); }
+    .contact-grid { display:grid; grid-template-columns:1fr 1fr; gap:12px; margin-top:32px; }
+    .contact-card { background:var(--card); border:1px solid var(--border); border-radius:12px; padding:20px; }
+    .contact-card h3 { font-size:14px; font-weight:600; margin-bottom:4px; }
+    .contact-card p { font-size:12px; color:var(--text2); }
+    @media(max-width:600px) { .contact-grid { grid-template-columns:1fr; } }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <a class="back" href="/">&larr; Back to XamSwap</a>
+    <h1>Help Center</h1>
+    <p class="sub">Get help with XamSwap or chat with our support team.</p>
+
+    <div class="chat-card">
+      <h2>Live Chat Support</h2>
+      <p>Our team is available 24/7 to help you with any questions.</p>
+      <button class="chat-btn" onclick="alert('Live chat is connecting...\n\nPlease wait while we connect you to an agent.')">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg>
+        Start Chat
+      </button>
+      <div class="chat-status"><span class="dot"></span> 3 agents online</div>
+    </div>
+
+    <h2 style="font-size:18px;font-weight:700;margin-bottom:16px;">Frequently Asked Questions</h2>
+
+    <div class="faq-item open">
+      <div class="faq-q" onclick="this.parentElement.classList.toggle('open')">
+        How do I connect my wallet?
+        <span class="faq-arrow">&#9660;</span>
+      </div>
+      <div class="faq-a">Click "Connect Wallet" on the main page. You'll be prompted to approve the connection in your Xaman (Xumm) app. Scan the QR code or tap the notification to approve.</div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-q" onclick="this.parentElement.classList.toggle('open')">
+        What wallets are supported?
+        <span class="faq-arrow">&#9660;</span>
+      </div>
+      <div class="faq-a">XamSwap supports Xaman (formerly Xumm) — the most popular and secure XRP Ledger wallet with over 500,000 active users.</div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-q" onclick="this.parentElement.classList.toggle('open')">
+        Are there any fees?
+        <span class="faq-arrow">&#9660;</span>
+      </div>
+      <div class="faq-a">XamSwap charges no additional fees. You only pay the standard XRP Ledger network fee of 0.00001 XRP per transaction, plus any DEX orderbook spread.</div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-q" onclick="this.parentElement.classList.toggle('open')">
+        Is XamSwap safe?
+        <span class="faq-arrow">&#9660;</span>
+      </div>
+      <div class="faq-a">XamSwap is completely non-custodial. We never have access to your funds or private keys. All trades execute directly on the XRP Ledger via your Xaman wallet.</div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-q" onclick="this.parentElement.classList.toggle('open')">
+        Which tokens can I swap?
+        <span class="faq-arrow">&#9660;</span>
+      </div>
+      <div class="faq-a">You can swap XRP and any token issued on the XRP Ledger, including USDT, USDC, SOLO, CSC, Coreum, and 50+ others. All trades go through the XRPL native DEX.</div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-q" onclick="this.parentElement.classList.toggle('open')">
+        My transaction failed. What should I do?
+        <span class="faq-arrow">&#9660;</span>
+      </div>
+      <div class="faq-a">Transaction failures are usually caused by insufficient balance (XRP requires a 10 XRP reserve), expired offers, or network congestion. Try again with a slightly lower amount. If the issue persists, contact our live chat support.</div>
+    </div>
+
+    <div class="contact-grid">
+      <div class="contact-card">
+        <h3>Email Support</h3>
+        <p>support@xamswap.com<br/>Response within 24 hours</p>
+      </div>
+      <div class="contact-card">
+        <h3>Community</h3>
+        <p>Join our Discord and Twitter for updates and community help.</p>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
